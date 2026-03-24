@@ -12,6 +12,11 @@
     </url>
     <url>
         <loc>
+            http://localhost:8000/best-chocolate-in-the-world/
+        </loc>
+    </url>
+    <url>
+        <loc>
             http://localhost:8000/
         </loc>
     </url>
